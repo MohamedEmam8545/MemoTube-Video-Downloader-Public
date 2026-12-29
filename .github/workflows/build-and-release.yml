@@ -4,7 +4,7 @@ name: Build & Release
 on:
   push:
     branches: [main]
-    paths: ['MemoTubeDownloader-Project*.zip']
+    paths: ['MemoTubeDownloader-Project-public.zip']
   workflow_dispatch:
 permissions:
   contents: write
@@ -23,7 +23,7 @@ jobs:
         with:
           gradle-version: 8.7
       - name: Unzip project
-        run: unzip -q MemoTubeDownloader-Project*.zip
+        run: unzip -q MemoTubeDownloader-Project-public.zip
       - name: Read version
         id: ver
         run: |
